@@ -80,3 +80,8 @@ Connect with me
     <img src="https://skillicons.dev/icons?i=instagram" />
   </a>
 </p>
+
+
+🌍 Languages: English • Arabic • Italian • Spanish • French
+
+🚀 Building, learning, and improving one project at a time.
