@@ -70,3 +70,13 @@ What I Work With
 <p align="center">
   <i>Building things, breaking things, and learning how to build them better.</i>
 </p>
+
+<h3 align="center">
+Connect with me
+</h3>
+
+<p align="center">
+  <a href="https://www.instagram.com/x_yassine_o/">
+    <img src="https://skillicons.dev/icons?i=instagram" />
+  </a>
+</p>
